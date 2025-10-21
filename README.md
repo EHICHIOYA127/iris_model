@@ -30,7 +30,7 @@ python src/train.py
 
 5. Evaluating the model: Assessing the model's performance using various metrics such as accuracy score and confusion metrix to guage its effectiveness in classifying iris species
 
-6. Interpreting the model: In conclusion, the predictions made from the first 10 predicted speciess and the first 10 actual species, it could be observed that the first ten predicted values [1, 0, 2, 1, 1, 0, 1, 2, 1, 1], matches the first ten true values [1, 0, 2, 1, 1, 0, 1, 2, 1, 1]. this shows a good sign that the model is performing well. and also,with the accuracy score of 100%, it revealed that all predictions made were accurate. hence, the model achieved a perfect prediction accuracy in this project.
+6. Interpreting the model: Here, from the predictions made from the first 10 predicted speciess and the first 10 actual species, it could be observed that the first ten predicted values [1, 0, 2, 1, 1, 0, 1, 2, 1, 1], matches the first ten true values [1, 0, 2, 1, 1, 0, 1, 2, 1, 1]. this shows a good sign that the model is performing well. and also,with the accuracy score of 100%, it revealed that all predictions made were accurate. hence, the model achieved a perfect prediction accuracy in this project.
 
 ##  Contibutions
 
